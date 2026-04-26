@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Expense Tracker</h1>
+
+  <!-- FORM -->
+  <form id="expense-form">
+    <input id="nameInput" placeholder="Expense name" />
+    <input id="amountInput" placeholder="Amount" />
+
+    <select id="categoryInput">
+      <option value="">Select category</option>
+    </select>
+
+    <button type="submit" id="submitBtn">Add Expense</button>
+  </form>
+
+  <!-- MESSAGE -->
+  <p id="message"></p>
+
+  <!-- SEARCH + FILTER -->
+  <div class="controls">
+    <input id="searchInput" placeholder="Search expense..." />
+
+    <select id="filter-category">
+      <option value="all">All Categories</option>
+    </select>
+
+    <select id="sort">
+      <option value="default">Sort</option>
+      <option value="high">Amount High → Low</option>
+      <option value="low">Amount Low → High</option>
+    </select>
+  </div>
+
+  <!-- LIST -->
+  <ul id="expense-list"></ul>
+
+  <!-- STATS -->
+  <div id="stats"></div>
+
+</body>
+<script src = "script.js"></script>
+</html>
